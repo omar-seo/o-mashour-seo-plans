@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عمر مشهور — خبير SEO | Omar Mashhour SEO Specialist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --navy:#0A2540;--navy-mid:#1B4F8A;--navy-light:#2563EB;
+  --gold:#F59E0B;--gold-soft:#FEF3C7;--gold-dark:#D97706;
+  --green:#10B981;--green-soft:#D1FAE5;
+  --woo:#7F54B3;--woo-soft:#F3EEF9;--woo-mid:#9B6DD1;
+  --blue-soft:#EFF6FF;--blue-text:#1D4ED8;
+  --red:#EF4444;
+  --bg:#F0F4F9;--card:#FFFFFF;
+  --text1:#0F172A;--text2:#475569;--text3:#94A3B8;
+  --border:#E2E8F0;--border-soft:#F1F5F9;
+  --sh:0 2px 12px rgba(10,37,64,.07);
+  --sh-lg:0 8px 40px rgba(10,37,64,.13);
+  --r:16px;--r-sm:8px;--r-xs:6px;
+}
+
+html[data-lang="ar"]{font-family:'Cairo',sans-serif;direction:rtl}
+html[data-lang="en"]{font-family:'Inter',sans-serif;direction:ltr}
+html[data-lang="ar"] *{font-family:'Cairo',sans-serif}
+html[data-lang="en"] *{font-family:'Inter',sans-serif}
+html[data-lang="ar"] .en{display:none!important}
+html[data-lang="en"] .ar{display:none!important}
+
+body{background:var(--bg);color:var(--text1);line-height:1.6;min-height:100vh}
+
+/* ─── HEADER ─── */
+.hdr{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);position:sticky;top:0;z-index:200;box-shadow:0 2px 20px rgba(0,0,0,.18)}
+.hdr-inner{max-width:1160px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:40px;height:40px;background:var(--gold);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;color:var(--navy);letter-spacing:0;flex-shrink:0}
+.logo-name{color:#fff;font-size:17px;font-weight:700;line-height:1.2}
+.logo-sub{color:rgba(255,255,255,.5);font-size:11px;font-weight:400}
+.lang-btn{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:30px;padding:7px 14px 7px 8px;cursor:pointer;transition:.2s;color:#fff;font-size:13px;font-weight:600;white-space:nowrap}
+html[data-lang="en"] .lang-btn{padding:7px 8px 7px 14px}
+.lang-btn:hover{background:rgba(255,255,255,.2)}
+.lang-flag{width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800}
+
+/* ─── HERO ─── */
+.hero{background:linear-gradient(150deg,var(--navy) 0%,#0F4C82 60%,#1B4F8A 100%);padding:64px 24px 90px;text-align:center;color:#fff;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-40%;left:-10%;width:500px;height:500px;background:radial-gradient(circle,rgba(37,99,235,.25) 0%,transparent 70%);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:55px;background:var(--bg);clip-path:ellipse(55% 100% at 50% 100%)}
+.hero-chip{display:inline-flex;align-items:center;gap:6px;background:rgba(245,158,11,.18);border:1px solid rgba(245,158,11,.38);color:var(--gold);padding:6px 18px;border-radius:30px;font-size:12px;font-weight:700;margin-bottom:22px;letter-spacing:.4px}
+.hero h1{font-size:44px;font-weight:900;line-height:1.2;margin-bottom:14px;letter-spacing:-.5px}
+.hero h1 span{color:var(--gold)}
+.hero-sub{font-size:17px;color:rgba(255,255,255,.72);max-width:600px;margin:0 auto;line-height:1.75}
+
+/* ─── MAIN ─── */
+.main{max-width:1160px;margin:0 auto;padding:0 20px 70px}
+
+/* ─── GRID ─── */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:-36px;align-items:start}
+
+/* ─── CARD ─── */
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);border:1.5px solid var(--border);display:flex;flex-direction:column;overflow:hidden;transition:transform .25s,box-shadow .25s;position:relative}
+.card:hover{transform:translateY(-5px);box-shadow:var(--sh-lg)}
+.card.featured{border:2px solid var(--gold);transform:translateY(-10px)}
+.card.featured:hover{transform:translateY(-14px)}
+
+/* card header */
+.c-head{padding:26px 24px 22px;border-bottom:1px solid var(--border)}
+.featured .c-head{background:linear-gradient(145deg,#0A2540 0%,#1B4F8A 100%)}
+
+.badges{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:13px}
+.badge{font-size:10.5px;font-weight:700;padding:3px 11px;border-radius:20px;letter-spacing:.3px}
+.b-start{background:var(--blue-soft);color:var(--blue-text)}
+.b-grow{background:var(--gold-soft);color:#92400E}
+.b-dom{background:var(--woo-soft);color:#4C1D95}
+.b-pop{background:var(--gold);color:var(--navy)}
+.b-woo{background:var(--woo-soft);color:var(--woo);display:flex;align-items:center;gap:3px}
+
+.c-name{font-size:24px;font-weight:800;color:var(--text1);line-height:1.2}
+.featured .c-name{color:#fff}
+.c-desc{font-size:14.5px;color:var(--text2);margin-top:6px;line-height:1.6}
+.featured .c-desc{color:rgba(255,255,255,.62)}
+
+.price-row{display:flex;align-items:baseline;gap:3px;margin-top:16px}
+.p-sym{font-size:20px;font-weight:700}
+.p-amt{font-size:48px;font-weight:900;line-height:1;letter-spacing:-2px}
+.p-mo{font-size:13px;color:var(--text3);margin-inline-start:4px;font-weight:400}
+.featured .p-mo{color:rgba(255,255,255,.45)}
+.col-start .p-sym,.col-start .p-amt{color:#1D4ED8}
+.col-grow .p-sym,.col-grow .p-amt{color:var(--gold)}
+.col-dom .p-sym,.col-dom .p-amt{color:var(--woo)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:22px}
+.stat{text-align:center;display:flex;flex-direction:column;align-items:center;gap:7px}
+.stat-circle{width:72px;height:72px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:3px solid}
+.col-start .stat-circle{background:#EFF6FF;border-color:#93C5FD}
+.col-grow .stat-circle{background:#FFFBEB;border-color:#FCD34D}
+.col-dom .stat-circle{background:#F5F3FF;border-color:#C4B5FD}
+.stat-n{font-size:26px;font-weight:900;line-height:1;letter-spacing:-1px}
+.col-start .stat-n{color:#1D4ED8}
+.col-grow .stat-n{color:var(--gold-dark)}
+.col-dom .stat-n{color:var(--woo)}
+.stat-l{font-size:12px;color:var(--text2);font-weight:600;line-height:1.35;text-align:center}
+
+/* body */
+.c-body{padding:4px 22px 0;flex:1}
+
+/* section labels */
+.sec-lbl{font-size:11px;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.8px;margin:18px 0 8px;display:flex;align-items:center;gap:6px}
+.sec-lbl::after{content:'';flex:1;height:1px;background:var(--border)}
+
+.woo-sec{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--woo);background:var(--woo-soft);border:1px solid #DDD0F5;padding:8px 14px;border-radius:var(--r-xs);margin:16px 0 10px}
+
+/* feature list */
+.flist{list-style:none}
+.fi{display:flex;align-items:flex-start;gap:10px;padding:6px 0;font-size:15px;color:var(--text1);line-height:1.5}
+.fi-ico{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;font-size:10px;font-weight:800}
+.ico-y{background:var(--green-soft);color:var(--green)}
+.ico-n{background:var(--border-soft);color:var(--text3)}
+.ico-w{background:var(--woo-soft);color:var(--woo)}
+.fi.no{color:var(--text3);text-decoration:line-through;text-decoration-color:var(--border)}
+
+/* footer */
+.c-foot{padding:20px 22px 24px;margin-top:auto}
+.cta{width:100%;padding:15px;border-radius:11px;font-size:16px;font-weight:700;cursor:pointer;border:2px solid;transition:.2s;letter-spacing:.2px;display:block;text-align:center;text-decoration:none}
+.cta-s{border-color:#1D4ED8;color:#1D4ED8;background:transparent}
+.cta-s:hover{background:#1D4ED8;color:#fff}
+.cta-g{border-color:var(--gold);color:#fff;background:var(--gold)}
+.cta-g:hover{background:var(--gold-dark);border-color:var(--gold-dark)}
+.cta-d{border-color:var(--woo);color:var(--woo);background:transparent}
+.cta-d:hover{background:var(--woo);color:#fff}
+
+/* ─── COMPARE ─── */
+.cmp-wrap{margin-top:44px}
+.cmp-toggle{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 30px;background:var(--card);border:1.5px solid var(--border);border-radius:30px;font-size:15px;font-weight:600;color:var(--text2);cursor:pointer;margin:0 auto;transition:.2s;box-shadow:var(--sh)}
+.cmp-toggle:hover{border-color:var(--navy);color:var(--navy);box-shadow:var(--sh-lg)}
+.cmp-panel{display:none;margin-top:18px;background:var(--card);border-radius:var(--r);overflow:hidden;border:1.5px solid var(--border);box-shadow:var(--sh)}
+.cmp-panel.open{display:block}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+.t thead th{background:var(--navy);color:#fff;padding:14px 16px;text-align:center;font-weight:700;font-size:13.5px}
+.t thead th:first-child{text-align:right;width:36%}
+html[data-lang="en"] .t thead th:first-child{text-align:left}
+.t thead th:nth-child(2){background:#1565C0}
+.t thead th:nth-child(3){background:#B8860B}
+.t thead th:nth-child(4){background:#5B3D8A}
+.t tbody td{padding:10px 16px;border-bottom:1px solid var(--border);text-align:center;color:var(--text1)}
+.t tbody td:first-child{text-align:right;color:var(--text2);font-weight:500;background:#FAFBFC;border-inline-end:1px solid var(--border)}
+html[data-lang="en"] .t tbody td:first-child{text-align:left}
+.t tbody tr:last-child td{border-bottom:none}
+.t tbody tr:hover td{background:#F8FAFC}
+.t tbody tr:hover td:first-child{background:#EFF6FF}
+.cat-r td{background:#F0F4F9!important;font-size:10.5px!important;font-weight:700!important;color:var(--text3)!important;text-transform:uppercase;letter-spacing:.6px;padding:7px 16px!important;border-bottom:1px solid var(--border)!important}
+.tick{color:var(--green);font-size:17px;font-weight:700}
+.cross{color:#CBD5E1;font-size:17px}
+.pt{font-size:13px;color:var(--text2);font-weight:600}
+
+/* ─── FOOTER ─── */
+.ftr{background:var(--navy);color:rgba(255,255,255,.5);text-align:center;padding:24px 20px;font-size:14.5px;margin-top:50px}
+.ftr strong{color:var(--gold)}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:960px){
+  .grid{grid-template-columns:1fr;max-width:500px;margin:-20px auto 0}
+  .card.featured{transform:none}
+  .card.featured:hover{transform:translateY(-5px)}
+  .hero h1{font-size:32px}
+}
+@media(max-width:600px){
+  .hdr-inner{padding:12px 16px}
+  .hero{padding:48px 16px 80px}
+  .main{padding:0 12px 50px}
+  .hero h1{font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header class="hdr">
+  <div class="hdr-inner">
+    <div class="logo">
+      <div class="logo-mark">OM</div>
+      <div>
+        <div class="logo-name ar">عمر مشهور</div>
+        <div class="logo-name en">O. Mashhour</div>
+        <div class="logo-sub ar">خبير SEO | أكثر من 5 سنوات خبرة</div>
+        <div class="logo-sub en">SEO Specialist | 5+ Years Experience</div>
+      </div>
+    </div>
+    <button class="lang-btn" onclick="toggleLang()">
+      <span class="lang-flag ar">EN</span>
+      <span class="lang-flag en">ع</span>
+      <span class="ar">English</span>
+      <span class="en">عربي</span>
+    </button>
+  </div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-chip ar">🌟 خدمات SEO احترافية</div>
+  <div class="hero-chip en">🌟 Professional SEO Services</div>
+  <h1 class="ar">باقات <span>تحسين محركات البحث</span></h1>
+  <h1 class="en">Search Engine <span>Optimization Packages</span></h1>
+  <p class="hero-sub ar">خدمات SEO متكاملة ومدروسة لتحقيق نتائج حقيقية — تقني شامل، محتوى احترافي، روابط عالية الجودة، وتحسين WooCommerce متخصص</p>
+  <p class="hero-sub en">Full-service SEO designed for real results — deep technical audits, premium content, high-authority backlinks, and specialized WooCommerce optimization</p>
+</section>
+
+<!-- ═══ MAIN ═══ -->
+<main class="main">
+<div class="grid">
+
+  <!-- ╔══════════════════════════╗ -->
+  <!-- ║   CARD 1 — $200 Starter ║ -->
+  <!-- ╚══════════════════════════╝ -->
+  <div class="card col-start">
+    <div class="c-head">
+      <div class="badges">
+        <span class="badge b-start ar">الانطلاق</span>
+        <span class="badge b-start en">STARTER</span>
+      </div>
+      <div class="c-name ar">باقة الانطلاق</div>
+      <div class="c-name en">Starter Plan</div>
+      <div class="c-desc ar">مثالية للمواقع الصغيرة والشركات الناشئة التي تريد البناء الصحيح من الأساس.</div>
+      <div class="c-desc en">Perfect for small websites and startups building a solid SEO foundation.</div>
+      <div class="price-row">
+        <span class="p-sym">$</span><span class="p-amt">200</span>
+        <span class="p-mo ar">/ شهرياً</span>
+        <span class="p-mo en">/ month</span>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="stat-circle"><div class="stat-n">6</div></div><div class="stat-l ar">مقالات SEO / شهر</div><div class="stat-l en">SEO Articles / mo</div></div>
+      <div class="stat"><div class="stat-circle"><div class="stat-n">12</div></div><div class="stat-l ar">باك لينك / شهر</div><div class="stat-l en">Backlinks / mo</div></div>
+      <div class="stat"><div class="stat-circle"><div class="stat-n">6</div></div><div class="stat-l ar">صفحات محسّنة</div><div class="stat-l en">Optimized Pages</div></div>
+      <div class="stat"><div class="stat-circle"><div class="stat-n">25</div></div><div class="stat-l ar">كلمة مفتاحية</div><div class="stat-l en">Target Keywords</div></div>
+    </div>
+
+    <div class="c-body">
+      <div class="sec-lbl ar">التقني والبنية</div>
+      <div class="sec-lbl en">Technical & Structure</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تدقيق تقني أساسي (أخطاء الزحف، 404، إعادة التوجيه)</span><span class="en">Basic technical audit (crawl errors, 404s, redirects)</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">إعداد Google Search Console & Analytics</span><span class="en">Google Search Console & Analytics setup</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحسين Robots.txt وخريطة الموقع XML</span><span class="en">Robots.txt & XML Sitemap optimization</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحسين عناوين الصفحات (Title) والوصف التعريفي (6 صفحات)</span><span class="en">Title tags & meta descriptions optimization (6 pages)</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">SEO الصور: Alt Text + ضغط الصور</span><span class="en">Image SEO: alt text + compression</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">فحص التوافق مع الهاتف المحمول</span><span class="en">Mobile-friendliness check & fix</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">Schema Markup (بيانات منظمة)</span><span class="en">Schema Markup (structured data)</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">تحسين Core Web Vitals</span><span class="en">Core Web Vitals optimization</span></li>
+      </ul>
+
+      <div class="sec-lbl ar">المحتوى والاستراتيجية</div>
+      <div class="sec-lbl en">Content & Strategy</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">بحث وتحليل 25 كلمة مفتاحية مستهدفة</span><span class="en">Research & analysis of 25 target keywords</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">كتابة 6 مقالات SEO احترافية شهرياً</span><span class="en">6 professional SEO-optimized articles/month</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحسين الربط الداخلي الأساسي بين الصفحات</span><span class="en">Basic internal linking strategy</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">تحليل المنافسين وفجوات الكلمات المفتاحية</span><span class="en">Competitor & keyword gap analysis</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">استراتيجية Content Cluster</span><span class="en">Content cluster strategy</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">Local SEO + Google Business Profile</span><span class="en">Local SEO + Google Business Profile</span></li>
+      </ul>
+
+      <div class="sec-lbl ar">الروابط والتقارير</div>
+      <div class="sec-lbl en">Links & Reporting</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">12 باك لينك من مواقع موثوقة (DA 20+)</span><span class="en">12 backlinks from trusted sites (DA 20+)</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تقرير شهري مفصّل بالأداء والتحسينات</span><span class="en">Detailed monthly performance report</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">اجتماع شهري واحد لمتابعة النتائج</span><span class="en">1 monthly meeting to review results</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">وقت الاستجابة: 48 ساعة</span><span class="en">Response time: 48 hours</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">تدقيق الروابط السامة (Toxic Links Disavow)</span><span class="en">Toxic backlink audit & disavow</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">تحسين WooCommerce والمنتجات</span><span class="en">WooCommerce & product optimization</span></li>
+      </ul>
+    </div>
+
+    <div class="c-foot">
+      <a class="cta cta-s ar" href="https://wa.me/201030271616" target="_blank">💬 تواصل عبر واتساب</a>
+      <a class="cta cta-s en" href="https://wa.me/201030271616" target="_blank">💬 WhatsApp Us</a>
+    </div>
+  </div>
+
+  <!-- ╔═══════════════════════════════╗ -->
+  <!-- ║  CARD 2 — $250 Growth (★)    ║ -->
+  <!-- ╚═══════════════════════════════╝ -->
+  <div class="card featured col-grow">
+    <div class="c-head">
+      <div class="badges">
+        <span class="badge b-grow ar">نمو</span>
+        <span class="badge b-grow en">GROWTH</span>
+        <span class="badge b-pop ar">⭐ الأكثر طلباً</span>
+        <span class="badge b-pop en">⭐ Most Popular</span>
+      </div>
+      <div class="c-name ar">باقة النمو</div>
+      <div class="c-name en">Growth Plan</div>
+      <div class="c-desc ar">للشركات المتوسطة الجاهزة للمنافسة الفعلية والتصدر في نتائج Google.</div>
+      <div class="c-desc en">For mid-sized businesses ready for real Google competition and page-one rankings.</div>
+      <div class="price-row">
+        <span class="p-sym">$</span><span class="p-amt">250</span>
+        <span class="p-mo ar">/ شهرياً</span>
+        <span class="p-mo en">/ month</span>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="stat-circle"><div class="stat-n">10</div></div><div class="stat-l ar">مقالات SEO / شهر</div><div class="stat-l en">SEO Articles / mo</div></div>
+      <div class="stat"><div class="stat-circle"><div class="stat-n">22</div></div><div class="stat-l ar">باك لينك / شهر</div><div class="stat-l en">Backlinks / mo</div></div>
+      <div class="stat"><div class="stat-circle"><div class="stat-n">12</div></div><div class="stat-l ar">صفحة محسّنة</div><div class="stat-l en">Optimized Pages</div></div>
+      <div class="stat"><div class="stat-circle"><div class="stat-n">40</div></div><div class="stat-l ar">كلمة مفتاحية</div><div class="stat-l en">Target Keywords</div></div>
+    </div>
+
+    <div class="c-body">
+      <div class="sec-lbl ar">التقني والبنية</div>
+      <div class="sec-lbl en">Technical & Structure</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تدقيق تقني شامل + إصلاح فوري للأخطاء</span><span class="en">Full technical audit + immediate error fixes</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">Google Analytics + Search Console + Tag Manager</span><span class="en">Google Analytics + Search Console + Tag Manager</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">Schema Markup أساسي (مقالات، FAQ، الأعمال المحلية)</span><span class="en">Schema Markup: Article, FAQ, LocalBusiness</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحسين Core Web Vitals (أساسي) — LCP & CLS</span><span class="en">Core Web Vitals optimization (basic) — LCP & CLS</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">Canonical URLs + منع المحتوى المكرر</span><span class="en">Canonical URLs + duplicate content prevention</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحسين بنية Breadcrumb والربط الداخلي</span><span class="en">Breadcrumb structure & internal link architecture</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحسين كامل للصور (Alt، ضغط، WebP)</span><span class="en">Full image SEO (alt text, compression, WebP)</span></li>
+      </ul>
+
+      <div class="sec-lbl ar">المحتوى والاستراتيجية</div>
+      <div class="sec-lbl en">Content & Strategy</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">بحث 40 كلمة مفتاحية + تحليل فجوات المنافسين</span><span class="en">40 keywords + competitor gap analysis</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحليل 3 منافسين رئيسيين (نقاط القوة والضعف)</span><span class="en">Deep analysis of 3 main competitors</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">استراتيجية Content Cluster لبناء السلطة الموضوعية</span><span class="en">Content cluster strategy for topical authority</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">10 مقالات SEO احترافية شهرياً</span><span class="en">10 professional SEO articles/month</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">استهداف Featured Snippets (المقتطفات المميزة)</span><span class="en">Featured snippet targeting & optimization</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">Local SEO + تحسين Google Business Profile</span><span class="en">Local SEO + Google Business Profile optimization</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">تحسين WooCommerce والمنتجات</span><span class="en">WooCommerce product optimization</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">إدارة SEO كاملة + تقارير أسبوعية</span><span class="en">Full SEO management + weekly reports</span></li>
+      </ul>
+
+      <div class="woo-sec ar">🛒 تحسين WooCommerce — أساسي</div>
+      <div class="woo-sec en">🛒 WooCommerce Optimization — Basic</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">تحسين عناوين 10 منتجات شهرياً (Product Title SEO)</span><span class="en">10 product title optimizations/month</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">Meta Title + Meta Description للمنتجات</span><span class="en">Meta title & meta description for products</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">Product Schema أساسي (السعر والتوفر فقط)</span><span class="en">Basic Product Schema (price & availability only)</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">تحسين صفحات الفئات (أساسي)</span><span class="en">Category page optimization (basic)</span></li>
+        <li class="fi no"><span class="fi-ico ico-n">✕</span><span class="ar">وصف المنتجات + Breadcrumb Schema + تحسين السرعة</span><span class="en">Product descriptions + Breadcrumb schema + Speed</span></li>
+      </ul>
+
+      <div class="sec-lbl ar">الروابط والتقارير</div>
+      <div class="sec-lbl en">Links & Reporting</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">22 باك لينك عالي الجودة (DA 30+)</span><span class="en">22 high-quality backlinks (DA 30+)</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تدقيق الروابط السامة + Disavow File</span><span class="en">Toxic backlink audit + disavow file</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تقرير شهري مفصّل بالأداء والتوصيات</span><span class="en">Detailed monthly performance report</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">اجتماعان شهرياً لمتابعة الأداء والخطة</span><span class="en">2 meetings/month for performance & strategy review</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">وقت الاستجابة: 24 ساعة</span><span class="en">Response time: 24 hours</span></li>
+      </ul>
+    </div>
+
+    <div class="c-foot">
+      <a class="cta cta-g ar" href="https://wa.me/201030271616" target="_blank">💬 تواصل عبر واتساب</a>
+      <a class="cta cta-g en" href="https://wa.me/201030271616" target="_blank">💬 WhatsApp Us</a>
+    </div>
+  </div>
+
+  <!-- ╔══════════════════════════════════════╗ -->
+  <!-- ║  CARD 3 — $300 Dominate (WooCommerce)║ -->
+  <!-- ╚══════════════════════════════════════╝ -->
+  <div class="card col-dom">
+    <div class="c-head">
+      <div class="badges">
+        <span class="badge b-dom ar">التصدر</span>
+        <span class="badge b-dom en">DOMINATE</span>
+        <span class="badge b-woo ar">🛒 الأنسب لـ WooCommerce</span>
+        <span class="badge b-woo en">🛒 Best for WooCommerce</span>
+      </div>
+      <div class="c-name ar">باقة التصدر</div>
+      <div class="c-name en">Dominate Plan</div>
+      <div class="c-desc ar">للشركات الكبيرة ومتاجر WooCommerce الراغبة في الهيمنة الكاملة على نتائج Google.</div>
+      <div class="c-desc en">For large businesses & WooCommerce stores seeking full Google dominance and e-commerce SEO mastery.</div>
+      <div class="price-row">
+        <span class="p-sym">$</span><span class="p-amt">300</span>
+        <span class="p-mo ar">/ شهرياً</span>
+        <span class="p-mo en">/ month</span>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="stat-circle"><div class="stat-n">15</div></div><div class="stat-l ar">مقالة SEO / شهر</div><div class="stat-l en">SEO Articles / mo</div></div>
+      <div class="stat"><div class="stat-circle"><div class="stat-n">40</div></div><div class="stat-l ar">باك لينك / شهر</div><div class="stat-l en">Backlinks / mo</div></div>
+      <div class="stat"><div class="stat-circle"><div class="stat-n">25</div></div><div class="stat-l ar">صفحة محسّنة</div><div class="stat-l en">Optimized Pages</div></div>
+      <div class="stat"><div class="stat-circle"><div class="stat-n">70+</div></div><div class="stat-l ar">كلمة مفتاحية</div><div class="stat-l en">Target Keywords</div></div>
+    </div>
+
+    <div class="c-body">
+      <div class="sec-lbl ar">التقني والبنية</div>
+      <div class="sec-lbl en">Technical & Structure</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تدقيق تقني متقدم + إصلاح فوري لجميع الأخطاء</span><span class="en">Advanced technical audit + full immediate fixes</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحسين Core Web Vitals كامل (LCP, FID, CLS, INP)</span><span class="en">Full Core Web Vitals optimization (LCP, FID, CLS, INP)</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">Schema Markup متقدم: منتجات، مراجعات، FAQ، Breadcrumb، منظمة</span><span class="en">Advanced Schema: Product, Review, FAQ, Breadcrumb, Organization</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحسين Crawl Budget للمواقع والمتاجر الكبيرة</span><span class="en">Crawl budget optimization for large sites</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">استهداف Featured Snippets المتقدم + Voice Search</span><span class="en">Advanced featured snippets + voice search optimization</span></li>
+      </ul>
+
+      <div class="woo-sec ar">🛒 تحسين WooCommerce والمتجر الإلكتروني</div>
+      <div class="woo-sec en">🛒 WooCommerce & E-commerce Optimization</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">تحسين عناوين 30 منتج شهرياً (Product Title SEO)</span><span class="en">30 product title optimizations/month (SEO-focused)</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">كتابة وتحسين وصف المنتجات بأسلوب SEO احترافي</span><span class="en">Product descriptions rewritten for SEO & conversions</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">تحسين Meta Title + Meta Description لكل صفحات المنتجات</span><span class="en">Meta title & meta description for all product pages</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">Product Schema: السعر، التوفر، التقييمات، الشحن</span><span class="en">Product Schema: price, availability, ratings, shipping</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">تحسين صفحات الفئات والتصنيفات (Category SEO)</span><span class="en">Category & taxonomy page SEO optimization</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">SEO صور المنتجات: Alt Text + ضغط + WebP + تسمية الملفات</span><span class="en">Product image SEO: alt text, compression, WebP, filenames</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">Breadcrumb Schema لكل المنتجات والفئات والصفحات</span><span class="en">Breadcrumb schema for all products, categories & pages</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">تحسين سرعة WooCommerce (Cache، CDN، تحميل كسول)</span><span class="en">WooCommerce speed: caching, CDN, lazy loading</span></li>
+        <li class="fi"><span class="fi-ico ico-w">✓</span><span class="ar">تحسين بنية الروابط الداخلية بين المنتجات والمقالات</span><span class="en">Internal linking between products & blog articles</span></li>
+      </ul>
+
+      <div class="sec-lbl ar">المحتوى والاستراتيجية</div>
+      <div class="sec-lbl en">Content & Strategy</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">بحث 70+ كلمة مفتاحية + تحليل فجوات متقدم</span><span class="en">70+ keywords + advanced competitive gap analysis</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تحليل 5 منافسين رئيسيين + استراتيجية تفوق</span><span class="en">Deep analysis of 5 competitors + dominance strategy</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">15 مقالة SEO احترافية شهرياً</span><span class="en">15 professional SEO articles/month</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">إعادة تحسين المحتوى القديم وتحديثه</span><span class="en">Old content refresh & re-optimization</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">Local SEO متقدم + Google Business Profile (مواقع متعددة)</span><span class="en">Advanced Local SEO + Google Business Profile (multi-location)</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">إدارة SEO كاملة شهرياً</span><span class="en">Full monthly SEO management</span></li>
+      </ul>
+
+      <div class="sec-lbl ar">الروابط والدعم</div>
+      <div class="sec-lbl en">Links & Support</div>
+      <ul class="flist">
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">40 باك لينك عالي السلطة (DA 40+)</span><span class="en">40 high-authority backlinks (DA 40+)</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تدقيق الروابط السامة + Disavow متقدم</span><span class="en">Toxic backlink audit + advanced disavow</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">تقرير شهري مفصّل + مكالمة استراتيجية شهرية</span><span class="en">Detailed monthly report + monthly strategy call</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">اجتماعات أسبوعية لمتابعة سير العمل</span><span class="en">Weekly meetings for ongoing progress tracking</span></li>
+        <li class="fi"><span class="fi-ico ico-y">✓</span><span class="ar">دعم أولوية — وقت الاستجابة 12 ساعة</span><span class="en">Priority support — 12-hour response time</span></li>
+      </ul>
+    </div>
+
+    <div class="c-foot">
+      <a class="cta cta-d ar" href="https://wa.me/201030271616" target="_blank">💬 تواصل عبر واتساب</a>
+      <a class="cta cta-d en" href="https://wa.me/201030271616" target="_blank">💬 WhatsApp Us</a>
+    </div>
+  </div>
+
+</div><!-- /grid -->
+
+<!-- ═══ COMPARE TABLE ═══ -->
+<div class="cmp-wrap">
+  <button class="cmp-toggle" onclick="toggleCmp(this)">
+    <span id="cmpLblAr" class="ar">📊 عرض المقارنة التفصيلية بين الباقات ↓</span>
+    <span id="cmpLblEn" class="en">📊 Show Detailed Plan Comparison ↓</span>
+  </button>
+  <div class="cmp-panel" id="cmpPanel">
+    <table class="t">
+      <thead>
+        <tr>
+          <th><span class="ar">الخدمة</span><span class="en">Service</span></th>
+          <th><span class="ar">انطلاق / $200</span><span class="en">Starter / $200</span></th>
+          <th><span class="ar">نمو / $250</span><span class="en">Growth / $250</span></th>
+          <th><span class="ar">تصدر / $300</span><span class="en">Dominate / $300</span></th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr class="cat-r"><td colspan="4"><span class="ar">الكميات الشهرية</span><span class="en">Monthly Deliverables</span></td></tr>
+        <tr><td><span class="ar">الكلمات المفتاحية</span><span class="en">Target Keywords</span></td><td>25</td><td>40</td><td>70+</td></tr>
+        <tr><td><span class="ar">مقالات SEO</span><span class="en">SEO Articles</span></td><td>6</td><td>10</td><td>15</td></tr>
+        <tr><td><span class="ar">الصفحات المحسّنة</span><span class="en">Optimized Pages</span></td><td>6</td><td>12</td><td>25</td></tr>
+        <tr><td><span class="ar">الباك لينك</span><span class="en">Backlinks</span></td><td>12</td><td>22</td><td>40</td></tr>
+        <tr><td><span class="ar">جودة الباك لينك</span><span class="en">Backlink Quality</span></td><td><span class="pt">DA 20+</span></td><td><span class="pt">DA 30+</span></td><td><span class="pt">DA 40+</span></td></tr>
+        <tr><td><span class="ar">منتجات WooCommerce محسّنة</span><span class="en">WooCommerce Products</span></td><td><span class="cross">✕</span></td><td><span class="pt ar">10 منتجات — أساسي</span><span class="pt en">10 products — basic</span></td><td><span class="pt ar">30 منتج — متقدم</span><span class="pt en">30 products — advanced</span></td></tr>
+
+        <tr class="cat-r"><td colspan="4"><span class="ar">التقني والبنية</span><span class="en">Technical SEO</span></td></tr>
+        <tr><td><span class="ar">التدقيق التقني</span><span class="en">Technical Audit</span></td><td><span class="pt ar">أساسي</span><span class="pt en">Basic</span></td><td><span class="pt ar">شامل</span><span class="pt en">Full</span></td><td><span class="pt ar">متقدم</span><span class="pt en">Advanced</span></td></tr>
+        <tr><td>Schema Markup</td><td><span class="cross">✕</span></td><td><span class="pt ar">أساسي</span><span class="pt en">Basic</span></td><td><span class="tick">✓</span> <span class="pt ar">متقدم</span><span class="pt en">Advanced</span></td></tr>
+        <tr><td>Core Web Vitals</td><td><span class="cross">✕</span></td><td><span class="pt ar">أساسي</span><span class="pt en">Basic</span></td><td><span class="tick">✓</span> <span class="pt ar">كامل</span><span class="pt en">Full</span></td></tr>
+        <tr><td><span class="ar">Crawl Budget</span><span class="en">Crawl Budget Optimization</span></td><td><span class="cross">✕</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td></tr>
+
+        <tr class="cat-r"><td colspan="4"><span class="ar">المحتوى والاستراتيجية</span><span class="en">Content & Strategy</span></td></tr>
+        <tr><td><span class="ar">تحليل المنافسين</span><span class="en">Competitor Analysis</span></td><td><span class="cross">✕</span></td><td><span class="pt ar">3 منافسين</span><span class="pt en">3 competitors</span></td><td><span class="pt ar">5 منافسين</span><span class="pt en">5 competitors</span></td></tr>
+        <tr><td><span class="ar">Content Cluster</span><span class="en">Content Cluster Strategy</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td><td><span class="tick">✓</span></td></tr>
+        <tr><td>Featured Snippets</td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td><td><span class="tick">✓</span> <span class="pt ar">متقدم</span><span class="pt en">Advanced</span></td></tr>
+        <tr><td>Local SEO</td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td><td><span class="tick">✓</span> <span class="pt ar">متقدم</span><span class="pt en">Advanced</span></td></tr>
+        <tr><td><span class="ar">إعادة تحسين المحتوى القديم</span><span class="en">Old Content Refresh</span></td><td><span class="cross">✕</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td></tr>
+        <tr><td><span class="ar">إدارة SEO كاملة</span><span class="en">Full SEO Management</span></td><td><span class="cross">✕</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td></tr>
+
+        <tr class="cat-r"><td colspan="4"><span class="ar">WooCommerce</span><span class="en">WooCommerce</span></td></tr>
+        <tr><td><span class="ar">عناوين المنتجات (Title SEO)</span><span class="en">Product Title SEO</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span> <span class="pt ar">أساسي</span><span class="pt en">Basic</span></td><td><span class="tick">✓</span> <span class="pt ar">متقدم</span><span class="pt en">Advanced</span></td></tr>
+        <tr><td><span class="ar">وصف المنتجات SEO</span><span class="en">Product Descriptions</span></td><td><span class="cross">✕</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td></tr>
+        <tr><td><span class="ar">Meta Tags للمنتجات</span><span class="en">Product Meta Tags</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span> <span class="pt ar">أساسي</span><span class="pt en">Basic</span></td><td><span class="tick">✓</span></td></tr>
+        <tr><td>Product Schema</td><td><span class="cross">✕</span></td><td><span class="tick">✓</span> <span class="pt ar">أساسي</span><span class="pt en">Basic</span></td><td><span class="tick">✓</span> <span class="pt ar">متقدم</span><span class="pt en">Advanced</span></td></tr>
+        <tr><td><span class="ar">تحسين صفحات الفئات</span><span class="en">Category Page SEO</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span> <span class="pt ar">أساسي</span><span class="pt en">Basic</span></td><td><span class="tick">✓</span> <span class="pt ar">متقدم</span><span class="pt en">Advanced</span></td></tr>
+        <tr><td><span class="ar">سرعة WooCommerce</span><span class="en">WooCommerce Speed</span></td><td><span class="cross">✕</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td></tr>
+
+        <tr class="cat-r"><td colspan="4"><span class="ar">الروابط والتقارير</span><span class="en">Links & Reporting</span></td></tr>
+        <tr><td><span class="ar">تدقيق الروابط السامة</span><span class="en">Toxic Link Audit</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td><td><span class="tick">✓</span> <span class="pt ar">متقدم</span><span class="pt en">Advanced</span></td></tr>
+        <tr><td><span class="ar">التقرير الشهري</span><span class="en">Monthly Report</span></td><td><span class="tick">✓</span></td><td><span class="tick">✓</span></td><td><span class="tick">✓</span></td></tr>
+        <tr><td><span class="ar">الاجتماعات الشهرية</span><span class="en">Meetings</span></td><td><span class="pt ar">اجتماع × 1</span><span class="pt en">1 meeting/mo</span></td><td><span class="pt ar">اجتماعان × 2</span><span class="pt en">2 meetings/mo</span></td><td><span class="pt ar">أسبوعي</span><span class="pt en">Weekly</span></td></tr>
+        <tr><td><span class="ar">مكالمة استراتيجية</span><span class="en">Strategy Call</span></td><td><span class="cross">✕</span></td><td><span class="cross">✕</span></td><td><span class="tick">✓</span></td></tr>
+        <tr><td><span class="ar">وقت الاستجابة</span><span class="en">Support Response</span></td><td><span class="pt ar">48 ساعة</span><span class="pt en">48 hours</span></td><td><span class="pt ar">24 ساعة</span><span class="pt en">24 hours</span></td><td><span class="pt ar">12 ساعة</span><span class="pt en">12 hours</span></td></tr>
+
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="ftr">
+  <p class="ar">عمر مشهور — <strong>خبير SEO</strong> | أكثر من 5 سنوات خبرة في تحسين محركات البحث</p>
+  <p class="en">O. Mashhour — <strong>SEO Specialist</strong> | 5+ Years of Search Engine Optimization Experience</p>
+</footer>
+
+<script>
+function toggleLang(){
+  var h=document.documentElement,ar=h.getAttribute('data-lang')==='ar';
+  h.setAttribute('data-lang',ar?'en':'ar');
+  h.setAttribute('lang',ar?'en':'ar');
+  h.setAttribute('dir',ar?'ltr':'rtl');
+}
+function toggleCmp(btn){
+  var p=document.getElementById('cmpPanel'),open=p.classList.contains('open');
+  p.classList.toggle('open');
+  document.getElementById('cmpLblAr').textContent=open?'📊 عرض المقارنة التفصيلية بين الباقات ↓':'📊 إخفاء المقارنة ↑';
+  document.getElementById('cmpLblEn').textContent=open?'📊 Show Detailed Plan Comparison ↓':'📊 Hide Comparison ↑';
+}
+</script>
+</body>
+</html>
